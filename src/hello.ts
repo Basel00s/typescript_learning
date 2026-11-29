@@ -4,5 +4,5 @@ if (x == 1) {
     console.log("yes")
 }
 else{
-    console.log("no")
+    console.log("n")
 }
