@@ -1,11 +1,13 @@
-let showMsg = true;
-let x :number= 10;
-function showDetails(name: string, age: number, salary: number) {
-    if (showMsg == true) {
-        return(`hello${name},age${age},salary is${salary}`);
-    }
-    else{
-        return("nothing")
-    }
+function showData(name:string = "un",age:number,country?:string){
+    return(`${name}-${age}-${country}`)
 }
-console.log(showDetails("osama",40,50000))
+console.log(showData("basel",19))
+function addAll(...nums:number[]){
+    let res = 0;
+    for (let i=0;i < nums.length;i++) {
+        res  += nums[i]
+        
+    }
+
+}
+console.log(addAll(10,20,40,100))
