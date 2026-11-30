@@ -1,8 +1,11 @@
-console.log("hello")
-let x =1;
-if (x == 1) {
-    console.log("yes")
+let showMsg = true;
+let x :number= 10;
+function showDetails(name: string, age: number, salary: number) {
+    if (showMsg == true) {
+        return(`hello${name},age${age},salary is${salary}`);
+    }
+    else{
+        return("nothing")
+    }
 }
-else{
-    console.log("n")
-}
+console.log(showDetails("osama",40,50000))
