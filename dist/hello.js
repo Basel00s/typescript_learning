@@ -33,5 +33,5 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // console.log(compare(15,10))
 // console.log(compare(10,15))
 //tuple
-let article = [1, "title", "content", true];
+let article = [1, "title", true];
 //# sourceMappingURL=hello.js.map

@@ -45,4 +45,4 @@
 
 
 //tuple
-let article:[number,string,string,boolean] = [1,"title","content",true]
+let article:[number,string,boolean] = [1,"title",true] 
